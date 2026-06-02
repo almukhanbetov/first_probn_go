@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/almukhanbetovmukhtar/myprojects/probn/first_probn_go/.claude/skills/backend)",
+      "Bash(mkdir -p /Users/almukhanbetovmukhtar/myprojects/probn/first_probn_go/migrations)",
+      "Bash(mkdir -p /Users/almukhanbetovmukhtar/myprojects/probn/first_probn_go/internal/models)",
+      "Bash(mkdir -p /Users/almukhanbetovmukhtar/myprojects/probn/first_probn_go/internal/repository)",
+      "Bash(mkdir -p /Users/almukhanbetovmukhtar/myprojects/probn/first_probn_go/internal/handlers)"
+    ]
+  }
+}
